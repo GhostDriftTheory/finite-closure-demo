@@ -1,0 +1,18 @@
+
+cff-version: 1.2.0
+title: "Finite Constructive Closure: Minimal Demo (ρ_C↔ρ_K, UWP, Σ₁ certificate)"
+message: "If you use this demo, please cite it as below."
+authors:
+  - given-names: Manny
+    family-names: (author)
+    affiliation: Independent
+license: MIT
+type: software
+version: 1.0.0
+repository-code: https://example.org/fcc-demo
+keywords:
+  - computable analysis
+  - constructive reals
+  - finite-band positivity
+  - outward rounding
+  - sigma-1 certificate

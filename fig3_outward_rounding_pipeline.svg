@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+  <rect x="0" y="0" width="1200" height="800" fill="white" />
+  <text x="600" y="70" font-size="36" text-anchor="middle">外向き有理丸めと Σ₁ 証明書の生成パイプライン</text>
+
+  <!-- Boxes -->
+  <rect x="80" y="220" width="260" height="140" rx="12" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="210" y="265" font-size="20" text-anchor="middle">解析量の評価</text>
+  <text x="210" y="295" font-size="16" text-anchor="middle">カーネル応答・積分・不等式</text>
+
+  <rect x="420" y="220" width="260" height="140" rx="12" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="550" y="265" font-size="20" text-anchor="middle">区間演算</text>
+  <text x="550" y="295" font-size="16" text-anchor="middle">上下界付きの有理区間</text>
+
+  <rect x="760" y="220" width="260" height="140" rx="12" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="890" y="265" font-size="20" text-anchor="middle">外向き丸め</text>
+  <text x="890" y="295" font-size="16" text-anchor="middle">上界↑ 下界↓ の安全丸め</text>
+
+  <rect x="420" y="430" width="260" height="140" rx="12" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="550" y="475" font-size="20" text-anchor="middle">有限窓正性の検証</text>
+  <text x="550" y="505" font-size="16" text-anchor="middle">K(ξ) ≥ δ on [-Γ, Γ]</text>
+
+  <rect x="760" y="430" width="260" height="140" rx="12" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="890" y="475" font-size="20" text-anchor="middle">Σ₁ 証明書</text>
+  <text x="890" y="505" font-size="16" text-anchor="middle">表形式の有理解・再検証可能</text>
+
+  <!-- Arrows -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="black" />
+    </marker>
+  </defs>
+  <line x1="340" y1="290" x2="420" y2="290" stroke="black" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="680" y1="290" x2="760" y2="290" stroke="black" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="550" y1="360" x2="550" y2="430" stroke="black" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="680" y1="500" x2="760" y2="500" stroke="black" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Notes -->
+  <text x="600" y="740" font-size="14" text-anchor="middle">注：いずれの段階も有限データで完結。結果は離散的な Σ₁ 文として提示可能。</text>
+</svg>

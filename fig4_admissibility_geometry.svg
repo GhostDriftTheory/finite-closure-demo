@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+  <rect x="0" y="0" width="1200" height="800" fill="white" />
+  <text x="600" y="70" font-size="36" text-anchor="middle">Admissibility: monotone response and stable inverse</text>
+  <line x1="100" y1="700" x2="1100" y2="700" stroke="black" stroke-width="2" />
+  <line x1="100" y1="700" x2="100" y2="120" stroke="black" stroke-width="2" />
+  <text x="1100" y="730" font-size="18" text-anchor="end">alpha</text>
+  <text x="70" y="130" font-size="18" text-anchor="end" transform="rotate(-90 70,130)">R(alpha)=K(alpha)</text>
+  <path d="M 120 200 C 300 180, 500 240, 700 400 C 900 560, 1000 640, 1080 680"
+        fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="600" cy="420" r="6" fill="black" />
+  <circle cx="850" cy="620" r="6" fill="black" />
+  <line x1="600" y1="420" x2="850" y2="620" stroke="black" stroke-width="1" stroke-dasharray="6,6"/>
+  <text x="740" y="505" font-size="16">slope >= m &gt; 0</text>
+  <rect x="780" y="180" width="300" height="100" fill="none" stroke="black" stroke-width="2"/>
+  <text x="930" y="210" font-size="18" text-anchor="middle">Stable inverse</text>
+  <text x="930" y="240" font-size="14" text-anchor="middle">|R(a1)-R(a2)| >= m*|a1-a2|</text>
+  <text x="930" y="262" font-size="14" text-anchor="middle">=> R^{-1} is Lipschitz (1/m)</text>
+  <text x="600" y="770" font-size="14" text-anchor="middle">Note: UWP gives a rational lower bound for m on [-Gamma, Gamma].</text>
+</svg>

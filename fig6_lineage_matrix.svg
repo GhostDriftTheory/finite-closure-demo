@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900">
+  <rect x="0" y="0" width="1400" height="900" fill="white" />
+  <text x="700" y="70" font-size="36" text-anchor="middle">Lineage x Correspondence (scope-in)</text>
+  <rect x="100" y="130" width="1200" height="640" fill="none" stroke="black" stroke-width="2"/>
+  <line x1="600" y1="130" x2="600" y2="770" stroke="black" stroke-width="1"/>
+  <line x1="1000" y1="130" x2="1000" y2="770" stroke="black" stroke-width="1"/>
+  <line x1="100" y1="280" x2="1300" y2="280" stroke="black" stroke-width="1"/>
+  <line x1="100" y1="430" x2="1300" y2="430" stroke="black" stroke-width="1"/>
+  <line x1="100" y1="580" x2="1300" y2="580" stroke="black" stroke-width="1"/>
+  <text x="350" y="200" font-size="22" text-anchor="middle">Prior</text>
+  <text x="800" y="200" font-size="22" text-anchor="middle">FCC (rho_K)</text>
+  <text x="1200" y="200" font-size="22" text-anchor="middle">Extension</text>
+  <text x="180" y="245" font-size="18">Kristiansen (2017)</text>
+  <text x="180" y="395" font-size="18">Ben-Amram et al.</text>
+  <text x="180" y="545" font-size="18">Hiroshima & Kawamura (2023)</text>
+  <text x="180" y="695" font-size="18">Summary</text>
+  <text x="800" y="245" font-size="16" text-anchor="middle">subrecursive representability -> elementary conversions</text>
+  <text x="800" y="395" font-size="16" text-anchor="middle">complexity of conversions -> bridging via rho_K</text>
+  <text x="800" y="545" font-size="16" text-anchor="middle">elementary traceability -> tracing built-in</text>
+  <text x="800" y="695" font-size="16" text-anchor="middle">UWP + outward rounding -> Sigma-1 certificate</text>
+  <text x="1200" y="245" font-size="16" text-anchor="middle">existence -> certificate</text>
+  <text x="1200" y="395" font-size="16" text-anchor="middle">static -> dynamic</text>
+  <text x="1200" y="545" font-size="16" text-anchor="middle">number -> field</text>
+  <text x="1200" y="695" font-size="16" text-anchor="middle">scope-in vocabulary only</text>
+</svg>

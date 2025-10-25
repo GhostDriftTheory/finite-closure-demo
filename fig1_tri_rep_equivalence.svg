@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800">
+  <rect x="0" y="0" width="1200" height="800" fill="white" />
+  <text x="600" y="70" font-size="36" text-anchor="middle">三表現の相互変換と計算量（可計算解析スコープ内）</text>
+  <!-- Nodes -->
+  <rect x="160" y="180" rx="16" ry="16" width="280" height="120" fill="none" stroke="black" stroke-width="2"/>
+  <text x="300" y="235" font-size="30" text-anchor="middle">ρ_C</text>
+  <text x="300" y="270" font-size="18" text-anchor="middle">Cauchy（速収束名）</text>
+
+  <rect x="760" y="180" rx="16" ry="16" width="280" height="120" fill="none" stroke="black" stroke-width="2"/>
+  <text x="900" y="235" font-size="30" text-anchor="middle">ρ_D</text>
+  <text x="900" y="270" font-size="18" text-anchor="middle">Dedekind（左切断）</text>
+
+  <rect x="460" y="500" rx="16" ry="16" width="280" height="120" fill="none" stroke="black" stroke-width="2"/>
+  <text x="600" y="555" font-size="30" text-anchor="middle">ρ_K</text>
+  <text x="600" y="590" font-size="18" text-anchor="middle">カーネル×有限窓（解析的表現）</text>
+
+  <!-- Arrows and labels -->
+  <!-- C -> K -->
+  <path d="M 300 300 C 360 380, 540 380, 600 500" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="460" y="380" font-size="18" text-anchor="middle">変換：poly(n)</text>
+
+  <!-- K -> C -->
+  <path d="M 600 500 C 540 420, 360 420, 300 300" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="440" y="445" font-size="18" text-anchor="middle">変換：elementary</text>
+
+  <!-- D -> K -->
+  <path d="M 900 300 C 840 380, 660 380, 600 500" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="740" y="380" font-size="18" text-anchor="middle">変換：elementary</text>
+
+  <!-- K -> D -->
+  <path d="M 600 500 C 660 420, 840 420, 900 300" fill="none" stroke="black" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="760" y="445" font-size="18" text-anchor="middle">変換：elementary</text>
+
+  <!-- Σ1 and traceability badges -->
+  <rect x="930" y="520" rx="10" ry="10" width="230" height="90" fill="none" stroke="black" stroke-width="2"/>
+  <text x="1045" y="555" font-size="20" text-anchor="middle">付帯性質（ρ_K）</text>
+  <text x="1045" y="585" font-size="16" text-anchor="middle">Σ₁証明可能性・elementary traceability</text>
+
+  <!-- Arrowhead marker -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L10,3 L0,6 z" fill="black" />
+    </marker>
+  </defs>
+
+  <!-- Footer -->
+  <text x="600" y="770" font-size="14" text-anchor="middle">注：計算量は代表的上界の例示。パラメータ(Ξ, λ, Δ)は固定。</text>
+</svg>
